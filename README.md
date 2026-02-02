@@ -24,14 +24,8 @@ I specialize in architecting scalable SaaS solutions, high-performance cloud inf
 
 ---
 
-### 📈 GitHub Stats
-![Pawan's GitHub stats](https://github-readme-stats.vercel.app/api?username=pawanlaksahan&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pawanlaksahan&layout=compact&theme=radical)
-
----
-
 ### 📫 Let's Connect
-* **LinkedIn:** [pawan-laksahan](https://www.linkedin.com/in/pawan-laksahan)
+* **LinkedIn:** www.linkedin.com/in/pawan-laksahan-22a451209
 * **Email:** pawanlaksahan10@gmail.com
 
 ---
